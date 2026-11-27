@@ -1,0 +1,14 @@
+node_modules/
+.env
+.gemini-browser-profile/
+data/sessions.sqlite
+data/sessions.sqlite-*
+tests/
+package-lock.json
+# Next.js build output (web/)
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+.claude/
